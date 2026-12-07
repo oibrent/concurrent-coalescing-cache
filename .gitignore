@@ -1,0 +1,3 @@
+*.o
+cachelab
+.DS_Store
